@@ -43,9 +43,6 @@ public class OrderPage {
     //подтверждение заказа
     private By confirmButton = By.xpath("//button[normalize-space()='Да']");
 
-    //окно об успешном заказе
-    private By successfulOrder = By.xpath("//div[contains(text(), 'Заказ оформлен')]");
-
     public OrderPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
@@ -70,7 +67,7 @@ public class OrderPage {
         WebElement element = wait.until(ExpectedConditions.elementToBeClickable(confirmButton));
 
         wait.until(ExpectedConditions.elementToBeClickable(element));
-        //((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", element);
+
         element.click();
 
     }
@@ -104,8 +101,5 @@ public class OrderPage {
                 ));
 
         return element.isDisplayed();
-        //new WebDriverWait(driver, Duration.ofSeconds(15))
-                //.until(ExpectedConditions.visibilityOfElementLocated(successfulOrder));
-        //return driver.findElement(successfulOrder).isDisplayed();
     }
 }

@@ -3,10 +3,6 @@ package ru.practicum;
 import org.junit.*;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
-import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import ru.practicum.pages.MainPage;
 
 import java.util.Arrays;
@@ -62,16 +58,4 @@ public class FaqTest {
 
     }
 
-    public class OrderTest {
-
-        @Rule
-        public DriverFactory driverFactory = new DriverFactory();
-
-        private String firstName;
-        private String lastName;
-        private String address;
-        private String metro;
-        private String phoneNumber;
-        private String date;
-    }
 }
